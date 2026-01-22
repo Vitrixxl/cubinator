@@ -10,8 +10,7 @@
     "typescript": "^5"
   },
   "dependencies": {
-    "@opentui/core": "^0.1.74",
-    "@opentui/solid": "^0.1.74",
-    "solid-js": "^1.9.10"
+    "ink": "^6.6.0",
+    "react": "^19.2.3"
   }
 }
